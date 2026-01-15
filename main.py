@@ -22,7 +22,7 @@ intents = discord.Intents.default()
 intents.message_content = True
 client = discord.Client(intents=intents)
 
-parole_vietate = ["coglione", "succhiami", "vaffanculo"] # Aggiungi qui le tue parole
+parole_vietate = ["coglione", "succhiami", "vaffanculo", "gay", "frocio", "stronzo", "negro", "nigger", "nigga", "porco dio", "dio cane", "dioporco", "diocane", "troia"] # Aggiungi qui le tue parole
 
 @client.event
 async def on_ready():
